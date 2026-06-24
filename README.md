@@ -1,4 +1,4 @@
-# Codeforces 题目集（按 rating 分类）
+# Codeforces Problem Fetcher
 
 本目录收集了 [Codeforces](https://codeforces.com) 平台上 rating 1000–2000（步长 100）的所有题目题面，按 rating 分别存放在 `by_rating/` 目录下。
 
