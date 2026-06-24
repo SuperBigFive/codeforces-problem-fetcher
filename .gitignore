@@ -1,0 +1,6 @@
+# 断点续传进度文件（含已抓题目列表，不应上传）
+*.progress.json
+
+# Python 缓存
+__pycache__/
+*.pyc
